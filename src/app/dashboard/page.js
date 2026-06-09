@@ -25,6 +25,7 @@ export default function DashboardPage() {
 
     checkAuth();
 
+
     const { data: authListener } = supabase.auth.onAuthStateChange((_event, session) => {
       if (!session?.user) {
         router.push("/login");
@@ -52,7 +53,7 @@ export default function DashboardPage() {
         </div>
         <h1 className="text-2xl font-semibold text-slate-900 dark:text-white">Dashboard is now the home page</h1>
         <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
-          Use the root page to access the full dashboard and switch between sections.
+          Use the roots page to access the full dashboard and switch between sections.
         </p>
         <Link
           href="/"
