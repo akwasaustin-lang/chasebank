@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Sidebar, MobileNav } from "@/components/Sidebar";
+import { Sidebar } from "@/components/Sidebar";
+import { Menu, X } from "lucide-react";
 import { QuickActions } from "@/components/Quickactions";
 import {
   formatCurrency,
@@ -16,6 +17,7 @@ const sections = ["Overview", "Accounts", "Transactions", "Cards", "Settings"];
 
 export default function Home() {
   const [selectedSection, setSelectedSection] = useState("Overview");
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [user, setUser] = useState(null);
   const [profile, setProfile] = useState(null);
   const [authLoading, setAuthLoading] = useState(true);
@@ -121,7 +123,7 @@ export default function Home() {
                     : "Not signed in. Please log in to access your profile."}
                 </p>
               </div>
-              <div className="flex flex-wrap gap-2">
+              <div className="hidden flex-wrap gap-2 md:flex">
                 {sections.map((section) => (
                   <button
                     key={section}
@@ -136,6 +138,16 @@ export default function Home() {
                     {section}
                   </button>
                 ))}
+              </div>
+              <div className="flex items-center gap-2 md:hidden">
+                <button
+                  type="button"
+                  onClick={() => setMobileMenuOpen(true)}
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-slate-100 text-slate-700 transition hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+                >
+                  <Menu className="h-5 w-5" />
+                  <span className="sr-only">Open navigation</span>
+                </button>
               </div>
             </div>
           </div>
@@ -363,7 +375,43 @@ export default function Home() {
         </main>
       </div>
 
-      <MobileNav selectedSection={selectedSection} onSelectSection={setSelectedSection} />
+      {mobileMenuOpen && (
+        <div className="fixed inset-0 z-50 md:hidden">
+          <div className="absolute inset-0 bg-slate-950/70" onClick={() => setMobileMenuOpen(false)} />
+          <div className="relative h-full w-72 overflow-y-auto bg-white p-5 shadow-2xl dark:bg-slate-950">
+            <div className="mb-6 flex items-center justify-between">
+              <h2 className="text-lg font-semibold text-slate-900 dark:text-white">Navigation</h2>
+              <button
+                type="button"
+                onClick={() => setMobileMenuOpen(false)}
+                className="rounded-xl p-2 text-slate-600 transition hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+              >
+                <X className="h-5 w-5" />
+                <span className="sr-only">Close menu</span>
+              </button>
+            </div>
+            <nav className="space-y-2">
+              {sections.map((section) => (
+                <button
+                  key={section}
+                  type="button"
+                  onClick={() => {
+                    setSelectedSection(section);
+                    setMobileMenuOpen(false);
+                  }}
+                  className={`w-full rounded-2xl px-4 py-3 text-left text-sm font-medium transition ${
+                    selectedSection === section
+                      ? "bg-blue-600 text-white"
+                      : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+                  }`}
+                >
+                  {section}
+                </button>
+              ))}
+            </nav>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
