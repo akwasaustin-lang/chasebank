@@ -15,7 +15,7 @@ export function QuickActions() {
   return (
     <div className="glass-card rounded-2xl p-5">
       <h3 className="text-sm font-semibold text-slate-900 dark:text-white mb-4">Quick Actions</h3>
-      <div className="grid grid-cols-3 sm:grid-cols-6 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
         {actions.map(({ label, icon: Icon, color, bg }, i) => (
           <button
             key={label}

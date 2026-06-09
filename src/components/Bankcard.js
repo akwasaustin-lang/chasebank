@@ -93,7 +93,7 @@ export function CardActions({ card, onToggleFreeze }) {
     <div className="glass-card rounded-2xl p-4">
       <div className="flex items-center justify-between mb-3">
         <h4 className="text-sm font-semibold text-slate-900 dark:text-white">Card Settings</h4>
-        <button className="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">
+        <button className="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
           <MoreHorizontal className="h-4 w-4 text-slate-400" />
         </button>
       </div>

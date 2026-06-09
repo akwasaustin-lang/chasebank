@@ -35,8 +35,8 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 px-4 py-10 dark:bg-navy-950">
-      <div className="mx-auto max-w-md rounded-3xl border border-slate-200 bg-white p-8 shadow-xl dark:border-navy-700 dark:bg-navy-900">
+    <div className="min-h-screen bg-slate-50 px-4 py-10 dark:bg-slate-950">
+      <div className="mx-auto max-w-md rounded-3xl border border-slate-200 bg-white p-8 shadow-xl dark:border-slate-700 dark:bg-slate-900">
         <h1 className="text-2xl font-semibold text-slate-900 dark:text-white">Sign in to Chase Bank</h1>
         <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">Enter your credentials to continue to your dashboard.</p>
 
@@ -49,7 +49,7 @@ export default function LoginPage() {
         <form onSubmit={handleLogin} className="mt-6 space-y-4">
           <div>
             <label className="block text-sm font-medium text-slate-700 dark:text-slate-300">Email</label>
-            <div className="mt-2 relative rounded-2xl border border-slate-200 bg-slate-50 p-3 dark:border-navy-700 dark:bg-navy-800">
+            <div className="mt-2 relative rounded-2xl border border-slate-200 bg-slate-50 p-3 dark:border-slate-700 dark:bg-slate-800">
               <Mail className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
               <input
                 type="email"
@@ -63,7 +63,7 @@ export default function LoginPage() {
 
           <div>
             <label className="block text-sm font-medium text-slate-700 dark:text-slate-300">Password</label>
-            <div className="mt-2 relative rounded-2xl border border-slate-200 bg-slate-50 p-3 dark:border-navy-700 dark:bg-navy-800">
+            <div className="mt-2 relative rounded-2xl border border-slate-200 bg-slate-50 p-3 dark:border-slate-700 dark:bg-slate-800">
               <Lock className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
               <input
                 type={showPassword ? "text" : "password"}
@@ -98,3 +98,4 @@ export default function LoginPage() {
     </div>
   );
 }
+

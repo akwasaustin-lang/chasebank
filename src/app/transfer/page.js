@@ -34,8 +34,8 @@ export default function TransferPage() {
 
   if (step === "success") {
     return (
-      <div className="min-h-screen bg-slate-50 px-4 py-10 dark:bg-navy-950">
-        <div className="mx-auto max-w-md rounded-3xl border border-slate-200 bg-white p-8 shadow-xl dark:border-navy-700 dark:bg-navy-900">
+      <div className="min-h-screen bg-slate-50 px-4 py-10 dark:bg-slate-950">
+        <div className="mx-auto max-w-md rounded-3xl border border-slate-200 bg-white p-8 shadow-xl dark:border-slate-700 dark:bg-slate-900">
           <div className="mb-6 text-center">
             <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
               <CheckCircle2 className="h-8 w-8" />
@@ -64,7 +64,7 @@ export default function TransferPage() {
           >
             Make another transfer
           </button>
-          <Link href="/" className="inline-flex w-full justify-center rounded-2xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-navy-700 dark:text-slate-300 dark:hover:bg-navy-800 mt-3">
+          <Link href="/" className="inline-flex w-full justify-center rounded-2xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800 mt-3">
             Back to Dashboard
           </Link>
         </div>
@@ -73,8 +73,8 @@ export default function TransferPage() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 px-4 py-10 dark:bg-navy-950">
-      <div className="mx-auto max-w-2xl rounded-3xl border border-slate-200 bg-white p-8 shadow-xl dark:border-navy-700 dark:bg-navy-900">
+    <div className="min-h-screen bg-slate-50 px-4 py-10 dark:bg-slate-950">
+      <div className="mx-auto max-w-2xl rounded-3xl border border-slate-200 bg-white p-8 shadow-xl dark:border-slate-700 dark:bg-slate-900">
         <h1 className="text-2xl font-semibold text-slate-900 dark:text-white">Transfer money</h1>
         <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">Complete a new transfer in just a few steps.</p>
 
@@ -84,7 +84,7 @@ export default function TransferPage() {
             <select
               value={form.from}
               onChange={(e) => setForm((current) => ({ ...current, from: e.target.value }))}
-              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none dark:border-navy-700 dark:bg-navy-800 dark:text-white"
+              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
             >
               {accounts.map((account) => (
                 <option key={account.id} value={account.id}>
@@ -101,7 +101,7 @@ export default function TransferPage() {
               value={form.recipient_name}
               onChange={(e) => setForm((current) => ({ ...current, recipient_name: e.target.value }))}
               placeholder="Recipient name"
-              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none dark:border-navy-700 dark:bg-navy-800 dark:text-white"
+              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
             />
           </div>
 
@@ -112,7 +112,7 @@ export default function TransferPage() {
               value={form.amount}
               onChange={(e) => setForm((current) => ({ ...current, amount: e.target.value }))}
               placeholder="0.00"
-              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none dark:border-navy-700 dark:bg-navy-800 dark:text-white"
+              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
             />
           </div>
 
@@ -123,7 +123,7 @@ export default function TransferPage() {
               value={form.description}
               onChange={(e) => setForm((current) => ({ ...current, description: e.target.value }))}
               placeholder="e.g. Monthly rent"
-              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none dark:border-navy-700 dark:bg-navy-800 dark:text-white"
+              className="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
             />
           </div>
 
@@ -142,3 +142,4 @@ export default function TransferPage() {
     </div>
   );
 }
+

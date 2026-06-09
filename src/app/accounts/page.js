@@ -5,8 +5,8 @@ import { Wallet, ArrowLeftRight } from "lucide-react";
 
 export default function AccountsPage() {
   return (
-    <div className="min-h-screen bg-slate-50 px-4 py-10 dark:bg-navy-950">
-      <div className="mx-auto max-w-xl rounded-3xl border border-slate-200 bg-white p-10 text-center shadow-xl dark:border-navy-700 dark:bg-navy-900">
+    <div className="min-h-screen bg-slate-50 px-4 py-10 dark:bg-slate-950">
+      <div className="mx-auto max-w-xl rounded-3xl border border-slate-200 bg-white p-10 text-center shadow-xl dark:border-slate-700 dark:bg-slate-900">
         <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
           <Wallet className="h-8 w-8" />
         </div>
@@ -25,3 +25,4 @@ export default function AccountsPage() {
     </div>
   );
 }
+

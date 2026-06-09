@@ -2,7 +2,7 @@ import { Shield } from "lucide-react";
 
 export default function AuthLayout({ children }) {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-navy-950 via-navy-800 to-navy-600 flex items-center justify-center p-4 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-800 to-slate-600 flex items-center justify-center p-4 relative overflow-hidden">
       {/* Background mesh */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 h-96 w-96 bg-blue-600/20 rounded-full blur-3xl" />

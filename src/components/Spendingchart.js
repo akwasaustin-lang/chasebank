@@ -20,16 +20,16 @@ export function SpendingChart() {
           <h3 className="text-sm font-semibold text-slate-900 dark:text-white">Cash Flow</h3>
           <p className="text-xs text-slate-400 mt-0.5">Income vs Expenses this year</p>
         </div>
-        <div className="flex items-center gap-1 bg-slate-100 dark:bg-navy-800 rounded-lg p-1">
+        <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 rounded-lg p-1">
           <button
             onClick={() => setActiveTab("area")}
-            className={cn("px-3 py-1 rounded-md text-xs font-medium transition-all", activeTab === "area" ? "bg-white dark:bg-navy-700 text-slate-900 dark:text-white shadow-sm" : "text-slate-500")}
+            className={cn("px-3 py-1 rounded-md text-xs font-medium transition-all", activeTab === "area" ? "bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm" : "text-slate-500")}
           >
             Area
           </button>
           <button
             onClick={() => setActiveTab("bar")}
-            className={cn("px-3 py-1 rounded-md text-xs font-medium transition-all", activeTab === "bar" ? "bg-white dark:bg-navy-700 text-slate-900 dark:text-white shadow-sm" : "text-slate-500")}
+            className={cn("px-3 py-1 rounded-md text-xs font-medium transition-all", activeTab === "bar" ? "bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm" : "text-slate-500")}
           >
             Bar
           </button>
@@ -127,7 +127,7 @@ export function SpendingBreakdown() {
                   {formatCurrency(item.amount)}
                 </span>
               </div>
-              <div className="h-1 w-full bg-slate-100 dark:bg-navy-800 rounded-full overflow-hidden">
+              <div className="h-1 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                 <div
                   className="h-full rounded-full transition-all"
                   style={{ width: `${item.percentage}%`, backgroundColor: getCategoryColor(item.category) }}

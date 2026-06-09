@@ -12,7 +12,7 @@ export function TransactionItem({ transaction }) {
   const catIcon = getCategoryIcon(transaction.category);
 
   return (
-    <div className="flex items-center gap-4 px-4 py-3.5 hover:bg-slate-50 dark:hover:bg-navy-800/40 transition-colors rounded-xl cursor-pointer group">
+    <div className="flex items-center gap-4 px-4 py-3.5 hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors rounded-xl cursor-pointer group">
       {/* Icon */}
       <div
         className="h-10 w-10 rounded-xl flex items-center justify-center flex-shrink-0 text-base"
@@ -79,7 +79,7 @@ export function TransactionList({ transactions, title = "Recent Transactions", s
 
   return (
     <div className="glass-card rounded-2xl overflow-hidden">
-      <div className="flex items-center justify-between px-4 py-4 border-b border-slate-100 dark:border-navy-700">
+      <div className="flex items-center justify-between px-4 py-4 border-b border-slate-100 dark:border-slate-700">
         <h3 className="text-sm font-semibold text-slate-900 dark:text-white">{title}</h3>
         {showViewAll && (
           <Link href="/transactions" className="text-xs text-blue-600 dark:text-blue-400 font-medium hover:underline flex items-center gap-0.5">
